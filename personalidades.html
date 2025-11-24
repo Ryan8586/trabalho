@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Consciência Negra — Personalidades</title>
+  <meta name="description" content="Personalidades negras brasileiras: mini-biografias e contribuições em arte, ciência, política e esporte." />
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a class="logo" href="index.html">Consciência Negra</a>
+      <nav class="main-nav" role="navigation" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">História</a></li>
+          <li><a href="personalidades.html">Personalidades</a></li>
+          <li><a href="acoes.html">Desafios e Ações</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" aria-pressed="false" aria-label="Alternar tema">Tema</button>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <h1>Personalidades e contribuições</h1>
+
+    <section id="filtro" aria-label="Filtro de áreas">
+      <label for="area">Filtrar por área:</label>
+      <select id="area" name="area" aria-controls="lista-personalidades">
+        <option value="todas">Todas</option>
+        <option value="arte">Arte</option>
+        <option value="politica">Política</option>
+        <option value="esporte">Esporte</option>
+        <option value="ciencia">Ciência</option>
+      </select>
+    </section>
+
+    <section id="lista-personalidades" class="list">
+      <article class="person" data-area="arte" tabindex="0" id="maria">
+        <img src="images/maria.svg" alt="Ilustração de Maria — referência a artistas negras" loading="lazy">
+        <h2>Elisa / Artista (exemplo)</h2>
+        <p>Contribuição na música e nas artes visuais — exemplo de biografia resumida para layout.</p>
+      </article>
+
+      <article class="person" data-area="politica" tabindex="0" id="zumbi">
+        <img src="images/zumbi.svg" alt="Ilustração estilizada de Zumbi dos Palmares" loading="lazy">
+        <h2>Zumbi dos Palmares</h2>
+        <p>Símbolo da resistência quilombola — liderança e memória histórica.</p>
+      </article>
+
+      <article class="person" data-area="esporte" tabindex="0" id="esporte">
+        <img src="images/esporte.svg" alt="Ilustração de atleta negra" loading="lazy">
+        <h2>Atleta — Exemplo</h2>
+        <p>Conquistas no esporte e representatividade — mini-biografia didática.</p>
+      </article>
+
+      <article class="person" data-area="ciencia" tabindex="0" id="ciencia">
+        <img src="images/ciencia.svg" alt="Ilustração de cientista negra" loading="lazy">
+        <h2>Pesquisadora — Exemplo</h2>
+        <p>Contribuições em pesquisa e educação — valorizar trajetórias pouco visibilizadas.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>Créditos e referências no README.</p>
+      <p><a href="README.md">README</a></p>
+    </div>
+  </footer>
+</body>
+</html>
